@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> WEBDEVELOPMENT</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./CSS/style1.css">
+       
+    <script src="./JS/script.js" defer></script>
+    <script src="./JS/modal.js" defer ></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        .header-section {
+            background-color: #0da5fd;
+            color: white;
+            padding: 60px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: left;
+            overflow: hidden;
+            position: relative;
+        }
+        #header-content {
+            max-width: 600px;
+            opacity: 0;
+            transform: translateY(50px);
+            animation: fadeInUp 1s ease-in-out forwards;
+        }
+        #header-content h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        #header-image {
+            max-width: 500px;
+            opacity: 0;
+            transform: translateX(-50px);
+            animation: slideIn 1s ease-in-out forwards 0.5s;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top animate_animated animate_fadeInDown">
+    <div class="container">
+        <!-- Brand Logo -->
+        <a class="navbar-brand" href="CodeUpCraft.html"><strong class="text-dark">CODE</strong><span class="highlight text-primary">Up</span><strong class="text-dark">CRAFT</strong></a>
+        
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                
+                <!-- Services Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                        <li><a class="dropdown-item" href="file:///C:/Users/yadav/OneDrive/Desktop/GROUP_FSD/web_develop.html">Web Development</a></li>
+                        <li><a class="dropdown-item" href="#">App Development</a></li>
+                        <li><a class="dropdown-item" href="#">Cloud Solutions</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="file:///C:/Users/yadav/OneDrive/Desktop/GROUP_FSD/casestudies.html#">Case Studies</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Our Process</a></li>
+                <li class="nav-item"><a class="nav-link" href="file:///C:/Users/yadav/OneDrive/Desktop/GROUP_FSD/testinomals.html">Testimonials</a></li>
+
+                <!-- About Us Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        About Us
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                        <li><a class="dropdown-item" href="#">Our Team</a></li>
+                        <li><a class="dropdown-item" href="#">Careers</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!--header -->
+<div class="container-fluid header-section "style="padding-top: 5px; margin-top:100px">
+    <div class="row w-100 d-flex align-items-center">
+        <div id="header-content" class="col-md-6 text-white">
+            <p class="text-uppercase">Website Design & Development</p>
+            <h1 class="text-light">Dreaming Of A Dynamic Online Home For Your Business? Say No More</h1>
+        </div>
+        <div class="col-md-6 d-flex justify-content-end">
+            <img id="header-image" src="./IMAGE/web1.jpg" alt="Mockup" class="img-fluid rounded">
+        </div>
+    </div>
+</div>
+<!--add sOMETHING -->
+<div class="container mt-4" style="background-color: #0da5fd;">
+    <div class="row">
+        <div class="col" style="height: 500px; width: 500px; ">
+            <!-- Content inside the div -->
+        </div>
+    </div>
+</div>
+   <!-- MORE !-->
+   <section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 text-light" style="background-color: #0da5fd;">
+                <div class="container p-5">
+                    <h1>Take Your Business From 0 To 100 With A Sleek Digital Showcase</h1>
+                    <br>
+                    <p>Our roster of digital services are unique for their attention to detail and reputation for success. We rely on data to guide our process in helping each client produce the most stunning websites, apps and strategies.</p>
+                </div>
+            </div>
+            <div class="col-md-6 text-light" style="background-color: rgb(7, 26, 35);">
+                <div class="container p-5">
+                    <div class="container">
+                        <i class="bi bi-code-square" style="color: white;"></i>
+                        <h6>Website Design & Development</h6>
+                        <p>Simple site navigation crafted specifically for your audience.</p>
+                    </div>
+                    <div class="container">
+                        <h6>Mobile Applications</h6>
+                        <p>Efficient apps to connect your audience on any device.</p>
+                    </div>
+                    <div class="container">
+                        <h6>Custom Web Applications</h6>
+                        <p>Intelligent digital solutions to make your website a powerful tool.</p>
+                    </div>
+                    <div class="container">
+                        <h6>Graphic Design</h6>
+                        <p>Brand your business with unforgettable imagery and design.</p>
+                    </div>
+                    <div class="container">
+                        <h6>Digital Marketing</h6>
+                        <p>Turn clicks into clients across digital platforms by transforming data into targeted content.</p>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <div class="d-flex justify-content-center">
+        <a href="file:///C:/Users/yadav/OneDrive/Desktop/GROUP_FSD/casestudies.html#" class="btn btn-primary center">View More</a>
+    </div>
+</section>
+<!-- HERE SCROLL ONE -->
+<div class="container mt-4 bg-secondary">
+    <div class="row">
+        <div class="col" style="height: 500px; width: 500px; ">
+            <!-- Content inside the div -->
+        </div>
+    </div>
+</div>  
+
+
+<!--FOOTER-->
+<footer class="bg-light py-4">
+    <div class="container text-center">
+        <hr>
+        <p class="mb-1">
+            +91 8758-332633 | +1 (716) 226-6755 | <a href="mailto:hr@decodeup.com">hr@decodeup.com</a>
+        </p>
+        <p class="small text-muted">
+            © 2025 DecodeUp (P) Limited, Group of NNC Infotech Private Limited Company.  
+            <a href="#">Profile</a> | 
+            <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy</a> | 
+            <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of use</a>
+        </p>
+        <p class="small text-muted">
+            A private limited company incorporated in India under company number U72900GJ2019PTC111721. 
+            Registered at 207-B, Trinity Business Park, L. P. Savani Road, Surat, Gujarat 395009
+        </p>
+        <div class="mt-2">
+            <a href="#"><img src="./IMAGE/instagram.svg" alt="Instagram"></a>
+            <a href="#"><img src="./IMAGE/twitter.svg" alt="Twitter"></a>
+            <a href="#"><img src="./IMAGE/facebook.svg" alt="Facebook"></a>
+        </div>
+    </div>
+</footer>
+
+<!-- Privacy Modal -->
+<div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="privacyModalLabel">Privacy Policy</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Your privacy policy details go here...
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Terms of Use Modal -->
+<div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="termsModalLabel">Terms of Use</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Your terms of use details go here...
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

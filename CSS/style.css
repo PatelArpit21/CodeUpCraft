@@ -1,0 +1,248 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h4 {
+    color: #333;
+}
+
+
+/* Navbar */
+.navbar {
+    padding: 1rem;
+}
+
+.navbar .navbar-brand {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.navbar .navbar-nav .nav-link {
+    font-size: 1.1rem;
+    padding: 1rem 1.5rem;
+}
+
+/* Hero Section */
+.hero-section {
+    margin-top: 120px;
+    padding: 60px 0;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    line-height: 1.3;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+/* Contact Form */
+.contact-form h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.contact-form .form-control {
+    padding: 1.2rem;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    border-radius: 0.5rem;
+}
+
+.contact-form .btn {
+    font-size: 1.1rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+/* Animated Section */
+#animatedSection {
+    position: relative;
+    height: 100vh;
+    text-align: center;
+    padding: 0;
+}
+
+.animated-text {
+    font-size: 3rem;
+    color: #fff;
+    font-weight: bold;
+    animation: fadeInText 3s ease-in-out;
+}
+
+/* Highlight Class */
+.highlight {
+    color: #FF5F00;
+}
+
+.col-md-2 .card{
+    border: 0;
+}
+
+.col-md-4 .card .card-title{
+    text-align: center;
+    font-weight: 600;
+}
+
+.mb-3 .col-md-4 .card{
+    border: 0;
+}
+
+.col-md-4 .card .card-img-top{
+    transform: scale(0.1);
+}
+
+.col-md-2 .card .card-title{
+    text-align: center;
+    font-weight: bold;
+    font-size: small;
+}
+
+.card-img{
+    transform: scale(0.6);
+}
+
+.grid .col-md-6:nth-child(1){
+    background-color: #00b3ff;
+}
+
+.grid .col-md-6:nth-child(2){
+    background-color: #001b27;
+}
+
+#contactForm .btn{
+    font-weight: bold;
+}
+
+.data p{
+    opacity: 0.8;
+}
+.data h1{
+    font-weight: bold;
+}
+
+.achivee .grid .card{
+    border: 0;
+    text-align: center;
+}
+
+.achivee .grid{
+    display: grid;
+    grid-template-columns: repeat(3,minmax(100px,1fr));
+}
+
+.achivee .grid .card h5{
+    font-size: 2dvh;
+}
+
+
+.achive .grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(100px,1fr));
+}
+
+.achive .grid .card{
+    border: 0;
+    text-align: center;
+}
+
+.achive .grid .card h5{
+    font-size: 1.5dvh;
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .contact-form h4 {
+        font-size: 1.2rem;
+    }
+}
+
+@media(width>991px){
+    .card-body h5{
+        font-size: 5dvh;
+    }
+    .card-body p{
+        font-size: 3dvh;
+    }
+}
+
+
+
+.show{
+    animation: show 0.5s;
+    animation-timeline: view();
+}
+@keyframes show {
+    0%{
+        opacity: 0;
+        transform: scale(0.6);
+    }25%, 85%{
+        opacity: 1;
+        transform: scale(1);
+    }
+    100%{
+        opacity: 0;
+        transform: scale(0.6);
+    }
+}
+
+
+.fadeInUp{
+    animation: fadeInUp 1s;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: scale(0.6)
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.blog-article img,
+.blog-article video { /* Style both images and videos */
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+    display: block;
+}
+
+.video-container { /* Style for video container */
+    position: relative;
+    padding-bottom: 56.25%; /* Aspect ratio 16:9 */
+    height: 0;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,42 @@
+@media (min-width: 992px){
+    .header-section p{
+        padding-inline: 300px;
+    }
+}
+
+@media (max-width: 540px) {
+    .value .grid {
+        display: grid;
+        grid-template-columns: repeat(1, minmax(150px, 1fr)) !important; /* Force single column */
+        justify-content: center;
+    }
+}
+
+
+@media(max-width: 468px){
+    .achivee .grid{
+        grid-template-columns: repeat(1,minmax(100px,1fr));
+    }
+}
+
+.value .grid{
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    gap: 40px;
+    font-weight: bold;
+    justify-content: center;
+}
+
+.achivee .grid .card{
+    border: 0;
+    text-align: center;
+}
+
+.achivee .grid{
+    display: grid;
+    grid-template-columns: repeat(3,minmax(100px,1fr));
+}
+
+.achivee .grid .card h5{
+    font-size: 2dvh;
+}

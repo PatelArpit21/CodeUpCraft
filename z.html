@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Glowing Background</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .work{
+            background-color: rgb(244, 244, 244);
+        }
+        .work .carousel{
+            display: grid;
+            grid-template-columns: repeat(7,200px);
+            gap: 100px;
+            overflow-x: scroll;
+            scrollbar-width: none;
+        }
+        .work .carousel .card{
+            background-color: rgb(244, 244, 244);
+            border-radius: 20px;
+            color: black;
+            text-align: center;
+            width: fit-content;
+            border: 0;
+        }
+        .work .carousel .card h1{
+            font-size: 2dvh;
+            font-weight: bold;
+        }
+        .work .carousel .card p{
+            font-size: 1.5dvh;
+        }
+        .work .carousel .card img{
+            height: 30px;
+            width: 30px;
+        }
+        .work .carousel .card::after{
+            position: absolute;
+            content: "";
+            top: 40px;
+            border: 2px solid lightblue;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="work">
+        <div class="container">
+            <h1 class="text-center text-4xl mt-5 pt-5 fw-bold">How It Works</h1>
+            <p class="text-center text-sm pt-2">Each marketing campaign we design begins with a comprehensive understanding of not only your business but your avatar. We research where your target audience spends their time and what they’re drawn to and translate this data into a profitable marketing plan.</p>
+            <div class="carousel mt-5 pb-3">
+                <article class="card">
+                    <img src="https://decodeup.com/static/1efda4c08cecfe05b78ade38eea0a4b8/initial-consultation.svg" alt="">
+                    <br>
+                    <h1 class="text-start">Evalution</h1>
+                    <p class="text-start pt-3">The first step is to define the baseline. Where does your website stand on ranking at present? To identify the real ranking results, Need to proceed with the crawlability phase which means checking how the website is found from the search engine.</p>
+                </article>
+                <article class="card">
+                    <img src="https://decodeup.com/static/03b5953d5da3a2cd7916c945e7feab4c/research.svg" alt="">
+                    <br>
+                    <h1 class="text-start">Competitor analysis</h1>
+                    <p class="text-start pt-3">It works as a powerful research strategy in helping you to rank higher, get more traffic, and earn more conversions. Analyze what's working for your competition and leverage this intelligence to improve SEO efforts. simply, it is an SEO comparison between two competing websites in a similar industry or business.</p>
+                </article>
+                <article class="card">
+                    <img src="https://decodeup.com/static/21f80854fbe1340b2be153d7caf20fbb/websitearchitecture.svg" alt="">
+                    <br>
+                    <h1 class="text-start">Relevent Keywords</h1>
+                    <p class="text-start pt-3">After the second phase, it’s time to start thinking of your keywords. Research relevant keywords and then use those results to plan and create your high-quality content.</p>
+                </article>
+                <article class="card">
+                    <img src="https://decodeup.com/static/1f61383bb8335d5fe9d2a5c87e290a22/detailedmockups.svg" alt="">
+                    <br>
+                    <h1 class="text-start">Content is king</h1>
+                    <p class="text-start pt-3">Creating quality content is the most important thing to do to optimize a website's appearance in search results. Content is the key and has the biggest influence on ranking.</p>
+                </article>
+                <article class="card">
+                    <img src="https://decodeup.com/static/a42bd5248d20a2092a0536343762b7b5/codingdesign.svg" alt="">
+                    <br>
+                    <h1 class="text-start">Texhnical SEO</h1>
+                    <p class="text-start pt-3">Technical functions have a big influence on webpages’ search visibility. It is good to check technical factors like responsiveness, mobile-friendliness and mobile-first design and webpage loading speed in all devices.</p>
+                </article>
+                <article class="card">
+                    <img src="https://decodeup.com/static/35f6a09f7cdf56eac85508e632fad1aa/qualityassurance.svg" alt="">
+                    <br>
+                    <h1 class="text-start">Link profile</h1>
+                    <p class="text-start pt-3">Links matter! Take advantage of the links that may higher in Google searches. The most valuable links are inbound links (or backlinks), which means that some other website that has high authority uses your webpage links in their content and website.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+</body>
+</html>
